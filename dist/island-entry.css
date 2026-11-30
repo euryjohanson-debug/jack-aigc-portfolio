@@ -35,3 +35,9 @@ html:has(dialog[open]){overflow:hidden}
 }
 @media(max-width:380px){.island-plus{width:26px;height:26px;flex-basis:26px}.island-plus:before,.island-plus:after{width:11px;height:1.5px}.hotspot-link span{font-size:14px;padding:9px}.hotspot-link small{font-size:7px}.h2{left:40%}.h3{left:36%}}
 @media(prefers-reduced-motion:reduce){.island-plus,.hotspot-link span,.portfolio-world{transition:none}.hotspot-link:hover .island-plus,.hotspot-link:focus-visible .island-plus{transform:none}}
+
+.contact-modal .contact-item{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:6px 10px}
+.contact-copy{flex-shrink:0;min-width:58px;min-height:36px;padding:7px 11px;border:1px solid #96aa8a;border-radius:6px;background:#e7eddf;color:#274331;font-size:12px;line-height:1.3}
+.contact-copy:hover{background:#dce8cf}.contact-copy:disabled{opacity:.65;cursor:wait}
+.contact-modal .contact-copy-status{min-height:22px;margin:10px 0 0;font-size:13px;color:#425548;line-height:1.7}
+@media(max-width:480px){.contact-modal .contact-row:has(.contact-values){flex-direction:column;align-items:stretch;gap:10px}.contact-modal .contact-values{width:100%}.contact-modal .contact-item{justify-content:space-between}.contact-modal .contact-item a{min-width:0}}
