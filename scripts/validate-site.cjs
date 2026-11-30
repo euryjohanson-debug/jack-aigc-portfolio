@@ -26,3 +26,6 @@ function checkImageFormats(dir){for(const item of fs.readdirSync(dir,{withFileTy
 checkImageFormats(root);
 for(const leaf of ['plane','maple','ginkgo','lotus'])exists('assets/leaves/'+leaf+'.webp');
 console.log('Verified WebP-only raster images and all four leaf silhouette masks.');
+
+// Adaptive floating-island camera clips, with all 61 still frames retained as fallback.
+for(let i=0;i<11;i++)exists('assets/island-motion-segments/part-'+String(i).padStart(2,'0')+'.mp4');
