@@ -8,10 +8,10 @@
 .island-plus{position:relative;display:block;width:32px;height:32px;flex:0 0 32px;border:1px solid var(--entry-edge);border-radius:50%;background:var(--entry-color);color:var(--entry-ink);box-shadow:0 2px 7px #10291a18,inset 0 1px 0 #ffffff30;transition:transform .2s,box-shadow .2s;pointer-events:none}
 .island-plus:before,.island-plus:after{content:'';position:absolute;left:50%;top:50%;width:13px;height:1.5px;border-radius:1px;background:currentColor;transform:translate(-50%,-50%)}
 .island-plus:after{transform:translate(-50%,-50%) rotate(90deg)}
-/* Silver gray, mint, grass green and pale pink with readable plus marks. */
+/* Silver gray, mint, blue lavender and pale pink with readable plus marks. */
 .entry-plane{--entry-color:#d9dddf;--entry-edge:#a6afb3;--entry-ink:#3c484e}
 .entry-maple{--entry-color:#bce4d5;--entry-edge:#86b9a4;--entry-ink:#285b48}
-.entry-ginkgo{--entry-color:#a3c968;--entry-edge:#789c43;--entry-ink:#344e1e}
+.entry-ginkgo{--entry-color:#c6c3f4;--entry-edge:#9691c9;--entry-ink:#413963}
 .entry-lotus{--entry-color:#efd0d9;--entry-edge:#c69ba9;--entry-ink:#744553}
 .hotspot-link span{font-size:18px;padding:13px 17px;background:color-mix(in srgb,var(--entry-color) 65%,transparent);border:1px solid #ffffff94;border-radius:6px;box-shadow:0 5px 22px #1b352015;transition:background .25s,transform .25s}
 .hotspot-link small{font-size:10px;letter-spacing:1.1px;padding-top:7px}
