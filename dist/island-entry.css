@@ -13,11 +13,11 @@
 .entry-maple{--entry-color:#bce4d5;--entry-edge:#86b9a4;--entry-ink:#285b48}
 .entry-ginkgo{--entry-color:#a3c968;--entry-edge:#789c43;--entry-ink:#344e1e}
 .entry-lotus{--entry-color:#efd0d9;--entry-edge:#c69ba9;--entry-ink:#744553}
-.hotspot-link span{font-size:18px;padding:13px 17px;background:rgba(247,248,240,.8);border:1px solid #ffffff94;border-radius:6px;box-shadow:0 5px 22px #1b352015;transition:background .25s,transform .25s}
+.hotspot-link span{font-size:18px;padding:13px 17px;background:color-mix(in srgb,var(--entry-color) 65%,transparent);border:1px solid #ffffff94;border-radius:6px;box-shadow:0 5px 22px #1b352015;transition:background .25s,transform .25s}
 .hotspot-link small{font-size:10px;letter-spacing:1.1px;padding-top:7px}
 .hotspot-link:hover .island-plus,.hotspot-link:focus-visible .island-plus{transform:translateY(-2px);box-shadow:0 4px 10px #10291a24,inset 0 1px 0 #ffffff40}
-.hotspot-link:hover span,.hotspot-link:focus-visible span{background:rgba(255,254,243,.9);transform:translateX(3px)}
-.h1{left:28%;top:60%}.h2{left:43%;top:43%}.h3{left:57%;top:68%}.h4{left:66%;right:auto;top:48%}
+.hotspot-link:hover span,.hotspot-link:focus-visible span{background:color-mix(in srgb,var(--entry-color) 75%,transparent);transform:translateX(3px)}
+.h1{left:28%;top:60%}.h2{left:43%;top:43%}.h3{left:57%;top:68%}.h4{left:auto;right:5%;top:48%}
 .portfolio-worlds{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:48px}
 .portfolio-world{min-height:360px;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:36px;border-radius:10px;overflow:hidden;isolation:isolate;transition:transform .3s}
 .portfolio-world:hover{transform:translateY(-5px)}
@@ -33,7 +33,30 @@ html:has(dialog[open]){overflow:hidden}
  .portfolio-worlds{grid-template-columns:1fr;margin-top:32px;gap:20px}.portfolio-world{min-height:300px;padding:28px}.portfolio-world h2{font-size:34px}
  .contact-modal{width:calc(100% - 24px);padding:40px 22px 30px}.contact-modal h2{font-size:28px}.contact-modal .contact-row{gap:12px;font-size:15px}.contact-modal .contact-values{font-size:14px}.contact-invite-title{font-size:28px}
 }
-@media(max-width:380px){.island-plus{width:26px;height:26px;flex-basis:26px}.island-plus:before,.island-plus:after{width:11px;height:1.5px}.hotspot-link span{font-size:14px;padding:9px}.hotspot-link small{font-size:7px}.h2{left:40%}.h3{left:36%}}
+@media(max-width:380px){.island-plus{width:26px;height:26px;flex-basis:26px}.island-plus:before,.island-plus:after{width:11px;height:1.5px}.hotspot-link span{font-size:14px;padding:9px}.hotspot-link small{font-size:7px}}
+
+/* Fit the four destinations inside the pinned scene on narrow and short screens. */
+@media (max-width:600px), (max-height:560px){
+ #story .capabilities{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-content:end;
+  gap:10px;
+  padding:0 14px max(8svh,env(safe-area-inset-bottom,0px));
+ }
+ #story .hotspot{position:static;min-width:0}
+ #story .hotspot-link{width:100%;height:100%}
+ #story .hotspot-link span{flex:1;min-width:0;overflow-wrap:anywhere}
+ #story #cap-description{display:none}
+}
+@media (max-height:560px) and (orientation:landscape){
+ #story .capabilities{align-content:center;padding:58px 16px 12px 39%}
+ #story .cap-copy{left:16px;top:50%;width:34%;transform:translateY(-35%)}
+ #story .cap-copy h2{font-size:clamp(18px,3vw,27px);line-height:1.3}
+ #story .hotspot-link{gap:6px;min-height:48px}
+ #story .hotspot-link span{font-size:15px;padding:8px 10px}
+ #story .hotspot-link small{font-size:8px;letter-spacing:.4px;padding-top:4px}
+}
 @media(prefers-reduced-motion:reduce){.island-plus,.hotspot-link span,.portfolio-world{transition:none}.hotspot-link:hover .island-plus,.hotspot-link:focus-visible .island-plus{transform:none}}
 
 .contact-modal .contact-item{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:6px 10px}
